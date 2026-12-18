@@ -1,0 +1,1 @@
+# Strict state transition guards

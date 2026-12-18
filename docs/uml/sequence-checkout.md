@@ -1,0 +1,4 @@
+# Sequence Diagram - Checkout
+
+```mermaid
+```

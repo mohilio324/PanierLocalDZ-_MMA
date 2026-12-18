@@ -1,0 +1,1 @@
+# CI pipeline: ruff/black, ESLint/Prettier, pytest, vite build
